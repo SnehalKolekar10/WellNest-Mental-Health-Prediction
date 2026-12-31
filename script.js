@@ -1,4 +1,4 @@
-// Update this URL only when you deploy your FastAPI backend.
+
 const API_URL =
   "https://wellnest-mental-health-prediction.onrender.com/predict";
 
